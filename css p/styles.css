@@ -1,0 +1,116 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* Container layout */
+.container {
+  display: grid;
+  grid-template-columns: 250px 1fr 250px;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Sidebar */
+.sidebar {
+  background-color: #222;
+  color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  margin-bottom: 15px;
+}
+
+.sidebar a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.sidebar a:hover {
+  color: #00bfff;
+}
+
+/* Feed */
+.feed {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.post {
+  margin-bottom: 30px;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.profile img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.profile-info {
+  font-size: 0.9em;
+  color: #555;
+}
+
+.post-content img {
+  width: 100%;
+  border-radius: 8px;
+  margin: 10px 0;
+}
+
+button {
+  background-color: #00bfff;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #0099cc;
+}
+
+/* Extra suggestions */
+.extra {
+  background-color: #e9ecef;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.extra a {
+  text-decoration: none;
+  color: #007bff;
+}
+
+.extra a:hover {
+  text-decoration: underline;
+}
